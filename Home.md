@@ -1,1 +1,1 @@
-test
+[もっちー書庫インデックス](https://github.com/mocchi-2022/stack_room/wiki/%E3%82%82%E3%81%A3%E3%81%A1%E3%83%BC%E6%9B%B8%E5%BA%AB%E3%82%A4%E3%83%B3%E3%83%87%E3%83%83%E3%82%AF%E3%82%B9)
