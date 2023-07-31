@@ -15,7 +15,7 @@
 * [ポリゴン形状に対して光線追跡するプログラム](http://ja.osdn.net/users/mocchi_2012/pf/mocchi_stack_room/wiki/Polygon_RayTrace) (2015/08/15更新)
 * [固有値をカルダノの公式で求めるプログラム](http://ja.osdn.net/users/mocchi_2012/pf/mocchi_stack_room/wiki/Eigen3_Cardano) (2013/3/31 更新)
 * [点のメッシュ(ポリゴン形状)への最接近点を求めるプログラム](http://ja.osdn.net/users/mocchi_2012/pf/mocchi_stack_room/wiki/Mesh_ClosestPoint) (2020/02/26更新)
-* [メッシュ沿いに等高線を引くプログラム](http://ja.osdn.net/users/mocchi_2012/pf/mocchi_stack_room/wiki/Mesh_Contour) (2022/6/20更新)
+* [メッシュ沿いに等高線を引くプログラム](https://github.com/mocchi-2022/stack_room/wiki/%E3%83%A1%E3%83%83%E3%82%B7%E3%83%A5%E3%81%AB%E7%AD%89%E9%AB%98%E7%B7%9A%E3%82%92%E5%BC%95%E3%81%8F%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%A0) (2022/6/20更新)
 * [メッシュをスムージングしてオフセットするプログラム](http://ja.osdn.net/users/mocchi_2012/pf/mocchi_stack_room/wiki/Mesh_Smoothing_Offset) (2023/04/16更新)
 * [正6面体を丸めたような形の球体メッシュを生成するプログラム](http://ja.osdn.net/users/mocchi_2012/pf/mocchi_stack_room/wiki/Sphere_Grid) (2015/08/15更新)
 * [ダイクストラ法による最短距離計算及び最短路探索ソース](http://ja.osdn.net/users/mocchi_2012/pf/mocchi_stack_room/wiki/dijkstra) (2009/1/29更新)
