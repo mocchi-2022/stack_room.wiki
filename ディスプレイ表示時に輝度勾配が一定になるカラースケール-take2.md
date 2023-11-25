@@ -15,13 +15,12 @@
 画像ファイル出力には、[https://libgd.github.io/ GD Graphics Library]を使ってみました。
 
 ## 結果
-＜前回＞ (グレイスケール画像は今回の修正版で再計算したものです)
-
-[[Embed(result_grayscale_fixed.png)]]
-
 ＜今回＞
+![今回](https://github.com/mocchi-2022/stack_room/blob/main/linear_luminance_colorscale/result_take2.png)
 
-[[Embed(result_take2.png)]]
+＜(参考)前回＞ (グレイスケール画像は今回の修正版で再計算したものです)
+![前回](https://github.com/mocchi-2022/stack_room/blob/main/linear_luminance_colorscale/result_grayscale_fixed.png)
+
 
 前回よりもかなり自然な感じになりました。
 
