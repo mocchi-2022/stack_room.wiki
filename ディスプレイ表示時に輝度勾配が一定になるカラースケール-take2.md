@@ -26,7 +26,6 @@
 
 ## ソース
 ```
-
 #include "gd.h"
 
 #include <cmath>
