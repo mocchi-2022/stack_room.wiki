@@ -26,7 +26,7 @@
 前回よりもかなり自然な感じになりました。
 
 ## ソース
-`
+```
 
 #include "gd.h"
 
@@ -240,7 +240,7 @@ int main(int argc, char *argv[]) {
 
 	return 0;
 }
-`
+```
 
 ## 参考サイト
  * [http://fujiwaratko.sakura.ne.jp/infosci/colorspace/colorspace2.html]
