@@ -14,7 +14,7 @@
 7. 最も近い点を決定
 
 ## C++実装
-`
+```
 #include <iostream>
 #include <vector>
 #include <algorithm>
@@ -103,4 +103,5 @@ int find_nearest(const std::vector<Vec3>& points, const Vec3& query, const Vec3&
 
     return nearest_idx; // 最近傍点のインデックス
 }
-`
+```
+
