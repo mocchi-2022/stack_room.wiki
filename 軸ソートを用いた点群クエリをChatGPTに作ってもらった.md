@@ -13,7 +13,7 @@
 6. s_i の範囲 [s_q - D1, s_q + D1] に含まれる点だけに対して全件距離評価
 7. 最も近い点を決定
 
-## C++実装
+## C++実装 (CharGPT製)
 ```
 #include <iostream>
 #include <vector>
