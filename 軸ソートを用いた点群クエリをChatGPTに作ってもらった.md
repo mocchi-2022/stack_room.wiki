@@ -4,9 +4,9 @@
 そこで、そのような処理となるC++ソースを、ChatGPTに作っていただきました。
 
 ## アルゴリズム概要
-1. 射影軸を示す単位ベクトル dir を予めユーザが決める。 例えば、点群がX軸方向に沿って配置されているようであれば、(1, 0, 0)等とする。
+1. 射影軸を示す単位ベクトル dir をユーザが決める。 例えば、点群がX軸方向に沿っているのであれば(1, 0, 0)等
 2. すべての点 p_i に対し、スカラー射影値 s_i = dot(p_i, dir) を事前計算
-   (s_i, index) のペアを std::vector に格納し、s_i で std::sort
+  * (s_i, index) のペアを std::vector に格納し、s_i で std::sort
 3. クエリ点 q に対して s_q = dot(q, dir) を計算
 4. s_q に最も近い s_i を2分探索で見つけ、候補点 p_k を取得
 5. 距離 D1 = distance(q, p_k) を計算
@@ -14,6 +14,7 @@
 7. 最も近い点を決定
 
 ## C++実装
+`
 #include <iostream>
 #include <vector>
 #include <algorithm>
@@ -102,3 +103,4 @@ int find_nearest(const std::vector<Vec3>& points, const Vec3& query, const Vec3&
 
     return nearest_idx; // 最近傍点のインデックス
 }
+`
