@@ -107,5 +107,5 @@ int find_nearest(const std::vector<Vec3>& points, const Vec3& query, const Vec3&
     return nearest_idx; // 最近傍点のインデックス
 }
 ```
-フルスクラッチで書いてこれだけなので、至ってシンプル、ということになると思います。
+フルスクラッチで書いてこれだけなので、至ってシンプルと言えると思います。
 Vec3クラスはOpenNurbs、mist等の既存ライブラリのものを使えば、更にコード量を減らせますね。
