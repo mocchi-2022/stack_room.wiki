@@ -108,4 +108,4 @@ int find_nearest(const std::vector<Vec3>& points, const Vec3& query, const Vec3&
 }
 ```
 フルスクラッチで書いてこれだけなので、至ってシンプル、ということになると思います。
-Vec部分はOpenNurbs、mist等の既存ライブラリのものを使えば、更にコード量を減らせますね。
+Vec3クラスはOpenNurbs、mist等の既存ライブラリのものを使えば、更にコード量を減らせますね。
