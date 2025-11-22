@@ -86,4 +86,4 @@ MITライセンス
 * [stb](http://github.com/nothings/stb) 実行可能ファイル形式の方で、指定された画像ファイルから縦横比を取得するために stb_image を使用しています。
 
 ## ダウンロード
-[ソース一式](https://github.com/downloads/users/47/47720/cpp_pptx_template_230322.zip/) (23/3/22更新、zlibからminizを使用するように変更、不具合修正)
+[リポジトリのリンク](https://github.com/mocchi-2022/cpp_pptx_template) (23/3/22更新、zlibからminizを使用するように変更、不具合修正 ... を25/11/22に再掲)
